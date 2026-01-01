@@ -1,0 +1,13 @@
+type: crash
+package: com.zhiliaoapp.musically:2024301040, targetSdk 35
+osVersion: google/tegu/tegu:16/BP4A.251205.006.E1/2025122500:user/release-keys
+uid: 10191 (u:r:untrusted_app:s0:c191,c256,c512,c768)
+cmdline: com.zhiliaoapp.musically
+processUptime: 6s
+
+signal: 11 (SIGSEGV), code 9 (SEGV_MTESERR), faultAddr d7bd5a40ffa0
+threadName: LynxNormalTask1
+MTE: enabled
+
+backtrace:
+    /data/app/~~HQUfqoGn8rtSBXyn_2REsA==/com.zhiliaoapp.musically-VT-7IhuvdL93MEjCso9SPw==/lib/arm64/libquick.so (pc e7cac)
